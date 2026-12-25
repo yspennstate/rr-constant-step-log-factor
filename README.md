@@ -1,5 +1,7 @@
 # The logarithmic factor in the tuned constant-step rate of random reshuffling
 
+Zenodo: [doi:10.5281/zenodo.24069892](https://doi.org/10.5281/zenodo.24069892) (all versions).
+
 Yitzchak Shmalo
 
 For strongly convex finite sums, the known last-iterate upper bounds for random reshuffling with a constant step
